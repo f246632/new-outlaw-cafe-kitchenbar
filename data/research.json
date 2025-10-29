@@ -1,0 +1,277 @@
+{
+  "business_name": "New Outlaw Café & Kitchenbar",
+  "formerly_known_as": "Café Outlaw",
+  "established": "Over 12 years of operation in the area",
+  "last_updated": "2025-10-24",
+
+  "location": {
+    "address": "Lieselotte-Berger-Straße 33",
+    "postal_code": "12355",
+    "city": "Berlin",
+    "district": "Neukölln",
+    "neighborhood": "Rudow",
+    "area_description": "Frauenviertel in Rudow, a tranquil residential area attracting young families, though considered less central due to proximity to freeway and Berlin-Brandenburg Airport",
+    "coordinates": {
+      "latitude": 52.4027758,
+      "longitude": 13.5062434
+    }
+  },
+
+  "contact_information": {
+    "phone": "+49 30 66620814",
+    "phone_alternate": "306-662-0814",
+    "whatsapp": "+49 178 7556114",
+    "email": "Autoiris182@gmail.com",
+    "website": "https://www.new-outlaw.de/",
+    "website_alternate": "https://newoutlaw.de/"
+  },
+
+  "social_media": {
+    "facebook": {
+      "url": "https://www.facebook.com/newoutlawberlin/",
+      "handle": "newoutlawberlin",
+      "likes": 934,
+      "check_ins": 2696,
+      "status": "active"
+    },
+    "instagram": {
+      "url": "https://www.instagram.com/new_outlaw_/",
+      "handle": "@new_outlaw_",
+      "alternate_handle": "@new_outlaw_bar",
+      "status": "active",
+      "followers": "Not publicly available in search results"
+    }
+  },
+
+  "online_platforms": {
+    "delivery": {
+      "wolt": {
+        "url": "https://wolt.com/en/deu/berlin/restaurant/new-outlaw-cafe-kitchenbar",
+        "delivery_radius": "Approximately 3km",
+        "delivery_methods": ["Own fleet delivery", "Pickup service"]
+      }
+    },
+    "review_platforms": {
+      "google_maps": {
+        "rating": 4.3,
+        "status": "active"
+      },
+      "restaurant_guru": {
+        "url": "https://restaurantguru.com/New-Outlaw-Berlin",
+        "rating": 4.4,
+        "total_reviews": 628
+      },
+      "tripadvisor": {
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g187323-d27193084-Reviews-New_Outlaw-Berlin.html",
+        "status": "Listed but no reviews yet"
+      },
+      "speisekarte_menu": {
+        "url": "https://speisekarte.menu/restaurants/berlin/cafe-outlaw"
+      }
+    }
+  },
+
+  "operating_hours": {
+    "source_website": {
+      "monday": "17:00 - 00:00",
+      "tuesday": "12:00 - 00:00",
+      "wednesday": "12:00 - 00:00",
+      "thursday": "12:00 - 00:00",
+      "friday": "12:00 - 03:00",
+      "saturday": "12:00 - 03:00",
+      "sunday": "12:00 - 00:00"
+    },
+    "source_wolt_delivery": {
+      "monday": "10:00 - 23:45",
+      "tuesday": "12:00 - 23:45",
+      "wednesday": "12:00 - 23:45",
+      "thursday": "12:00 - 23:45",
+      "friday": "12:00 - 02:45",
+      "saturday": "10:00 - 02:45",
+      "sunday": "10:00 - 23:45"
+    },
+    "note": "Hours may vary between dine-in and delivery services"
+  },
+
+  "business_type": {
+    "categories": [
+      "Café",
+      "Bar",
+      "Lounge",
+      "Kitchen",
+      "Sports Bar",
+      "Breakfast Café",
+      "Restaurant"
+    ],
+    "cuisine_type": "Greek/Mediterranean",
+    "price_range": "€€ (Medium/Moderate)",
+    "dining_style": "Casual dining with terrace seating"
+  },
+
+  "menu_specialties": {
+    "signature_items": [
+      "BBQ wings",
+      "BBQ ribs",
+      "Pizza on grilled pita",
+      "Toasts",
+      "Nachos",
+      "Filet américain",
+      "Flammkuchen (German flatbread)"
+    ],
+    "breakfast": {
+      "availability": "Groups of 5+ by reservation only",
+      "features": "Customizable toppings and variations"
+    },
+    "beverages": {
+      "craft_beer": true,
+      "coffee": "Expertly crafted coffee",
+      "cocktails": "Handcrafted cocktails",
+      "wine": "Fine wines selection",
+      "champagne": "Moët & Chandon available"
+    },
+    "menu_pdf": "Available on website"
+  },
+
+  "special_features": {
+    "atmosphere": [
+      "Mediterranean/Greek-inspired decor",
+      "Warm and trendy atmosphere",
+      "Modern and stylish interior",
+      "Vacation-like ambiance"
+    ],
+    "outdoor_seating": {
+      "terrace": true,
+      "features": "Newly designed terrace with palm trees",
+      "atmosphere": "Summer hotspot for cocktails"
+    },
+    "events": {
+      "themed_evenings": "Twice monthly",
+      "event_types": [
+        "Show cooking",
+        "Bingo nights",
+        "Disco nights",
+        "Epic summer parties",
+        "Late-night entertainment"
+      ]
+    },
+    "sports": "Sports bar with viewing facilities",
+    "positioning": "Summer hotspot for cocktails and BBQ"
+  },
+
+  "customer_reviews": {
+    "overall_sentiment": "Positive to mixed",
+    "ratings_summary": {
+      "google_maps": 4.3,
+      "restaurant_guru": 4.4,
+      "total_reviews_found": 628
+    },
+    "positive_feedback": [
+      "Perfect spot for date nights, casual lunches, or celebratory dinners",
+      "Impressive ambiance and cleanliness",
+      "Competent and welcoming staff",
+      "Nice service that restaurateurs care about",
+      "Tasty ribs and good filet américain",
+      "Freshly prepared dishes",
+      "Friendly staff",
+      "Good value for money (medium prices)",
+      "Warm hospitality known for over 12 years in the area"
+    ],
+    "areas_for_improvement": [
+      "Some service staff appeared overwhelmed during busy times",
+      "Occasional order mistakes (wrong drinks brought)",
+      "Missing ingredients reported (e.g., cane sugar in Caipirinha)",
+      "Missing items from orders (e.g., ice cream in ice chocolate)"
+    ]
+  },
+
+  "unique_selling_points": [
+    "Over 12 years of established presence in the Rudow area",
+    "Mediterranean/Greek-inspired atmosphere with vacation vibes",
+    "Terrace with palm trees for outdoor dining",
+    "Multi-functional venue (café, bar, lounge, sports bar)",
+    "BBQ and cocktail summer hotspot",
+    "Themed entertainment events twice monthly",
+    "Late-night hours on weekends (until 3 AM)",
+    "Delivery service through Wolt platform",
+    "Mix of breakfast, casual dining, and nightlife venue"
+  ],
+
+  "reputation_analysis": {
+    "strengths": [
+      "Long-standing local establishment (12+ years)",
+      "Consistent positive ratings (4.3-4.4 stars)",
+      "Strong social media presence (2,696 Facebook check-ins)",
+      "Versatile venue appealing to different demographics",
+      "Good food quality, especially BBQ items",
+      "Welcoming atmosphere and hospitality"
+    ],
+    "challenges": [
+      "Limited TripAdvisor presence/reviews",
+      "Occasional service inconsistencies during peak times",
+      "Location in less central district (Rudow)",
+      "Some order accuracy issues reported"
+    ],
+    "market_position": "Well-established neighborhood favorite with strong local following, positioning as a destination for Mediterranean-inspired cuisine, cocktails, and social events in the Rudow district"
+  },
+
+  "target_audience": {
+    "primary": [
+      "Young families in the neighborhood",
+      "Local residents seeking casual dining",
+      "Couples for date nights",
+      "Groups for social gatherings"
+    ],
+    "secondary": [
+      "Sports fans (sports bar feature)",
+      "Cocktail enthusiasts",
+      "BBQ lovers",
+      "Breakfast groups (5+ people)"
+    ]
+  },
+
+  "competitive_advantages": [
+    "Established local reputation over 12 years",
+    "Multi-functional venue (café, bar, kitchen, sports bar)",
+    "Unique Mediterranean/Greek atmosphere in the area",
+    "Outdoor terrace with distinctive palm tree décor",
+    "Regular themed entertainment events",
+    "Extended late-night hours on weekends",
+    "Both dine-in and delivery options",
+    "Versatile menu from breakfast to late-night dining"
+  ],
+
+  "research_notes": {
+    "data_collection_date": "2025-10-24",
+    "sources_consulted": [
+      "Official website (new-outlaw.de)",
+      "Facebook page",
+      "Instagram profile",
+      "Google Maps",
+      "Restaurant Guru",
+      "TripAdvisor",
+      "Wolt delivery platform",
+      "Berliner Woche local news article",
+      "Multiple menu aggregator sites"
+    ],
+    "data_confidence": "High - Multiple corroborating sources",
+    "missing_information": [
+      "Exact Instagram follower count",
+      "Detailed pricing for menu items",
+      "Complete menu with all items",
+      "Owner/management information",
+      "Staff size and structure",
+      "Seating capacity",
+      "Parking availability",
+      "Accessibility features",
+      "Payment methods accepted"
+    ],
+    "recommendations_for_further_research": [
+      "Direct visit to obtain full menu and pricing",
+      "Instagram account review for recent posts and engagement",
+      "Interview with owner/manager for business history",
+      "Customer survey for detailed satisfaction metrics",
+      "Competitor analysis in Rudow district",
+      "Analysis of themed event attendance and popularity"
+    ]
+  }
+}
